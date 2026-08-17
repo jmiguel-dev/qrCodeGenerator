@@ -20,7 +20,7 @@ public class S3StorageAdapter implements storagePort {
 
 
     public S3StorageAdapter(@Value("${aws.s3.region}")String region,
-                            @Value("${aws.s3.bucket-name}")String bucketName,){
+                            @Value("${aws.s3.bucket-name}")String bucketName){
         this.bucketName = bucketName;
         this.s3Client = S3Client.builder()
                 .region(Region.of(this.region))
